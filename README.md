@@ -1,0 +1,2 @@
+# takrorlash3
+g
